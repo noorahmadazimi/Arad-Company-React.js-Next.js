@@ -1,0 +1,9 @@
+{
+  "name": "Arad Software Company",
+  "short_name": "Arad",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b0b0b",
+  "theme_color": "#0ea5e9",
+  "icons": []
+}

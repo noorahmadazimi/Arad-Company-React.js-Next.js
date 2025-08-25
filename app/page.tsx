@@ -1,6 +1,7 @@
 import { Button } from '@/components/ui/button';
 import Link from 'next/link';
 import { ArrowRight, Code, Cpu, Database, Smartphone, Briefcase, Globe, Shield, Rocket } from 'lucide-react';
+import ContactForm from '@/components/contact-form';
 
 export default function Home() {
   const features = [
@@ -235,25 +236,7 @@ export default function Home() {
                 <li>• Flexible engagement models</li>
               </ul>
             </div>
-            <form className="p-6 rounded-xl border bg-card space-y-4">
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                <div>
-                  <label className="text-sm font-medium">Name</label>
-                  <input className="mt-1 w-full h-10 rounded-md border bg-background px-3 text-sm outline-none focus:ring-2 focus:ring-ring focus:border-transparent" placeholder="Jane Doe" />
-                </div>
-                <div>
-                  <label className="text-sm font-medium">Email</label>
-                  <input type="email" className="mt-1 w-full h-10 rounded-md border bg-background px-3 text-sm outline-none focus:ring-2 focus:ring-ring focus:border-transparent" placeholder="jane@company.com" />
-                </div>
-              </div>
-              <div>
-                <label className="text-sm font-medium">Project Details</label>
-                <textarea className="mt-1 w-full min-h-[120px] rounded-md border bg-background px-3 py-2 text-sm outline-none focus:ring-2 focus:ring-ring focus:border-transparent" placeholder="Briefly describe your project..." />
-              </div>
-              <Button className="w-full sm:w-auto" type="submit">
-                Send Message
-              </Button>
-            </form>
+            <ContactForm />
           </div>
         </div>
       </section>
